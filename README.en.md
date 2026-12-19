@@ -20,7 +20,8 @@ Full guide (landing page + step-by-step instructions): **https://inematds.github
 
 - [Bill Gates and the Future of Work · PDF, 3 pages](pdf/Bill_Gates_IA_e_Trabalho.pdf) (in Portuguese) — estimated timelines, income, control, and purpose.
 - [INEMA — Freedom to Create · PDF, 6 pages](pdf/INEMA_Liberdade_de_Criar.pdf) (in Portuguese) — from talking with AI to building independent systems.
-- [Episode 1 · Bill Gates and AI · 3 min 25 s](https://www.youtube.com/watch?v=eRKnCsWFVrc)
+- [Episode 1 · Bill Gates and AI · 3 min 25 s · audio in Portuguese](https://www.youtube.com/watch?v=eRKnCsWFVrc)
+- [Episode 2 · How to keep your independence with AI · 4 min 20 s · audio in Portuguese](https://www.youtube.com/watch?v=_gE0Xv9NQQU)
 - [Implementation playbook](PLAYBOOK.en.md)
 
 The timelines are Bill Gates's estimates from his interview with Nilay Patel on Decoder (The Verge). The autonomy levels reflect INEMA's interpretation. AL6 is a hypothesis. The demo compares rules chosen by a person.

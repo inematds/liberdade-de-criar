@@ -21,6 +21,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/liberdade-
 - [Bill Gates e o futuro do trabalho · PDF, 3 páginas](pdf/Bill_Gates_IA_e_Trabalho.pdf) — prazos estimados, renda, controle e propósito.
 - [INEMA — Liberdade de criar · PDF, 6 páginas](pdf/INEMA_Liberdade_de_Criar.pdf) — da conversa com a IA à criação de sistemas independentes.
 - [Episódio 1 · Bill Gates e a IA · 3 min 25 s](https://www.youtube.com/watch?v=eRKnCsWFVrc)
+- [Episódio 2 · Como manter sua independência com a IA · 4 min 20 s](https://www.youtube.com/watch?v=_gE0Xv9NQQU)
 - [Playbook de implementação](PLAYBOOK.md)
 
 Os prazos citados são estimativas de Bill Gates na entrevista a Nilay Patel no Decoder (The Verge). Os níveis de autonomia são uma interpretação da INEMA. O AL6 é uma hipótese. A demonstração compara regras escolhidas por uma pessoa.
