@@ -1,5 +1,7 @@
 # Da planilha ao alerta que você consegue conferir
 
+**🇧🇷 [Português](PLAYBOOK.md) · 🇺🇸 [English](PLAYBOOK.en.md) · 🇪🇸 [Español](PLAYBOOK.es.md)**
+
 O objetivo é comparar as decisões de uma rotina com casos já conhecidos e impedir que uma redução de avisos esconda uma falha. Use um navegador e Python 3. Testado em Linux, sem serviços externos ou custo de execução em nuvem.
 
 ```text

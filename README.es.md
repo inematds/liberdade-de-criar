@@ -1,0 +1,44 @@
+# Libertad de crear
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+[![Libertad de crear](guia/assets/banner-es.jpg)](https://inematds.github.io/liberdade-de-criar/guia/es/)
+
+![La herramienta cambia. La libertad de crear permanece.](aguia.png)
+
+## Qué es
+
+¿Cómo saber si una automatización ha mejorado? Dos reglas emiten la misma cantidad de alertas de ventas, pero una de ellas pasa por alto la caída en las ventas de arroz. Este kit permite comparar las decisiones, cambiar el criterio y verificar el resultado con cuatro casos ficticios. El ejemplo acompaña la reflexión de Nei Maldaner sobre el futuro del trabajo.
+
+Quieres usar la IA sin perder la capacidad de decidir cómo se hace el trabajo, comprobar el resultado y cambiar de herramienta. Este kit incluye dos lecturas en PDF (lo que dijo Bill Gates sobre la IA y el trabajo en la entrevista con Decoder y la visión de Nei Maldaner), un laboratorio en el navegador con cuatro tiendas ficticias y tres reglas de alerta, y un playbook para repetir la prueba con tu hoja de cálculo. Puedes leer y experimentar sin cuenta y sin costo.
+
+## 📖 Guía de uso
+
+Guía completa (página de presentación y pasos detallados): **https://inematds.github.io/liberdade-de-criar/guia/es/**
+
+## Lecturas y video
+
+- [Bill Gates y el futuro del trabajo · PDF, 3 páginas](pdf/Bill_Gates_IA_e_Trabalho.pdf) (en portugués) — plazos estimados, ingresos, control y propósito.
+- [INEMA — Libertad de crear · PDF, 6 páginas](pdf/INEMA_Liberdade_de_Criar.pdf) (en portugués) — de la conversación con la IA a la creación de sistemas independientes.
+- [Episodio 1 · Bill Gates y la IA · 3 min 25 s](https://www.youtube.com/watch?v=eRKnCsWFVrc)
+- [Playbook de implementación](PLAYBOOK.es.md)
+
+Los plazos citados son estimaciones de Bill Gates en la entrevista con Nilay Patel en Decoder (The Verge). Los niveles de autonomía son una interpretación de INEMA. El AL6 es una hipótesis. La demostración compara reglas elegidas por una persona.
+
+## Instalación y uso
+
+Descarga el ZIP en **Code → Download ZIP**, extrae el contenido y abre [laboratorio/index.html](laboratorio/index.html) en el navegador. Funciona sin cuenta y sin conexión a internet. Para repetir la prueba en Python 3, usa la biblioteca estándar.
+
+## El proceso de principio a fin
+
+1. 🧠 Lee los dos PDF. Elige una decisión que te gustaría revisar antes de delegarla.
+2. 🧠 Abre el laboratorio. Compara **«Volume mínimo» (Volumen mínimo)** y **«Calendário» (Calendario)**. Identifica el error antes de leer la explicación.
+3. ⚙️ Ejecuta `python3 laboratorio/alertas.py` para comprobar las tres reglas en el [CSV](laboratorio/vendas.csv).
+4. 🧠 Con «Calendário» (Calendario) activado, sube el mínimo de cuatro a cinco y observa qué alerta se pierde. Deshaz el cambio y explica el resultado.
+5. ⚙️ Comprueba la integridad de las lecturas desde el directorio raíz con `sha256sum -c SHA256SUMS`.
+
+## Instalación técnica
+
+- **Requisitos previos.** Un navegador y Python 3 (solo la biblioteca estándar) para la prueba en la línea de comandos.
+- **Archivos.** `laboratorio/index.html` (laboratorio sin conexión con los cuatro casos incorporados), `laboratorio/vendas.csv` (datos ficticios), `laboratorio/alertas.py` (compara las tres reglas), `pdf/` (las dos lecturas originales, en portugués), `SHA256SUMS` (sumas de verificación de los PDF), `guia/` (página de la guía en PT, `en/` y `es/`).
+- **Prueba.** `python3 laboratorio/alertas.py` debe imprimir `Original • Café, Pão, Arroz` (1 alerta falsa, 0 omitidas), `Volume mínimo • Café, Pão` (1 alerta falsa, 1 omitida) y `Com calendário • Café, Arroz` (0 alertas falsas, 0 omitidas). En la salida, «Volume mínimo» (Volumen mínimo) corresponde al botón del laboratorio. `sha256sum -c SHA256SUMS` verifica los PDF.
