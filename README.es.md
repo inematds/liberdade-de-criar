@@ -30,6 +30,25 @@ Los plazos citados son estimaciones de Bill Gates en la entrevista con Nilay Pat
 
 Descarga el ZIP en **Code → Download ZIP**, extrae el contenido y abre [laboratorio/index.html](laboratorio/index.html) en el navegador. Funciona sin cuenta y sin conexión a internet. Para repetir la prueba en Python 3, usa la biblioteca estándar.
 
+## Qué incluye el kit
+
+Este kit te ayuda a aprender a revisar una regla de alerta antes de delegar el trabajo a la IA, viendo en una prueba pequeña qué acierta cada decisión y qué pasa por alto. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Laboratorio de alertas (pantalla en portugués)](laboratorio/index.html)**: compara tres reglas en cuatro tiendas ficticias y muestra avisos, falsas alarmas y caídas que quedaron sin aviso.
+- **[Lectura (en portugués): Bill Gates, la IA y el trabajo](pdf/Bill_Gates_IA_e_Trabalho.pdf)**: resume en 3 páginas la entrevista de Bill Gates: los plazos que estima, ingresos, control y propósito.
+- **[Lectura (en portugués): Libertad de crear](pdf/INEMA_Liberdade_de_Criar.pdf)**: presenta en 6 páginas la visión de Nei Maldaner: por qué seguir creando y cómo pasar del chat a tus propios sistemas.
+- **[Guía práctica de la prueba](PLAYBOOK.es.md)**: enseña a armar la prueba, encontrar el punto de falla y repetirla con otros casos antes de automatizar los avisos.
+
+**Qué más incluye**
+
+- **[Prueba de las tres reglas en Python](laboratorio/alertas.py)**: lee la hoja de cálculo de ventas y muestra, para cada regla, los productos con aviso, las falsas alarmas y las pérdidas.
+- **[Hoja de cálculo de ejemplo](laboratorio/vendas.csv)**: reúne cuatro productos ficticios con las ventas de ayer y de hoy, tienda abierta o cerrada y si la caída es real.
+- **[Instrucción lista para tu IA](PLAYBOOK.es.md)**: le pide a la IA un quinto caso, con existencias agotadas, y una prueba que falla si una venta ausente cuenta como cero.
+- **[Guía práctica en inglés y español](PLAYBOOK.en.md)**: lleva el mismo paso a paso de la prueba a quienes leen en inglés o en español.
+- **[Verificación de las lecturas](SHA256SUMS)**: guarda el código de verificación de cada PDF, que permite comprobar si el archivo descargado está íntegro.
+
 ## El proceso de principio a fin
 
 1. 🧠 Lee los dos PDF. Elige una decisión que te gustaría revisar antes de delegarla.

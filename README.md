@@ -30,6 +30,25 @@ Os prazos citados são estimativas de Bill Gates na entrevista a Nilay Patel no 
 
 Baixe o ZIP em **Code → Download ZIP**, extraia o conteúdo e abra [laboratorio/index.html](laboratorio/index.html) no navegador. Funciona sem conta e sem internet. Para repetir o teste em Python 3, use a biblioteca padrão.
 
+## O que vem no kit
+
+Este kit serve para você aprender a conferir uma regra de alerta antes de entregar o trabalho à IA, vendo num teste pequeno o que cada escolha acerta e o que deixa passar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Laboratório dos alertas (tela em português)](laboratorio/index.html)**: compara três regras em quatro lojas fictícias e mostra avisos, falsos alarmes e quedas que ficaram sem aviso.
+- **[Leitura (em português): Bill Gates, IA e trabalho](pdf/Bill_Gates_IA_e_Trabalho.pdf)**: resume em 3 páginas a entrevista de Bill Gates: prazos que ele estima, renda, controle e propósito.
+- **[Leitura (em português): Liberdade de criar](pdf/INEMA_Liberdade_de_Criar.pdf)**: traz em 6 páginas a visão de Nei Maldaner: por que ainda construir e como ir do chat aos próprios sistemas.
+- **[Playbook do teste](PLAYBOOK.md)**: ensina a montar o teste, achar o ponto de falha e repetir com outros casos antes de automatizar avisos.
+
+**O que vem junto**
+
+- **[Teste das três regras em Python](laboratorio/alertas.py)**: lê a planilha de vendas e mostra, para cada regra, os produtos avisados, os falsos alarmes e as perdas.
+- **[Planilha de exemplo](laboratorio/vendas.csv)**: reúne quatro produtos fictícios com vendas de ontem e hoje, loja aberta ou fechada e se a queda é real.
+- **[Pedido pronto para a sua IA](PLAYBOOK.md)**: pede à IA um quinto caso, com estoque esgotado, e um teste que falha se venda ausente contar como zero.
+- **[Playbook em inglês e espanhol](PLAYBOOK.en.md)**: leva o mesmo passo a passo do teste a quem lê em inglês ou espanhol.
+- **[Conferência das leituras](SHA256SUMS)**: guarda o código de verificação de cada PDF, que permite conferir se o arquivo baixado está íntegro.
+
 ## O processo, do início ao fim
 
 1. 🧠 Leia os dois PDFs. Escolha uma decisão que você gostaria de conferir antes de delegar.
