@@ -26,6 +26,13 @@ Full guide (landing page + step-by-step instructions): **https://inematds.github
 
 The timelines are Bill Gates's estimates from his interview with Nilay Patel on Decoder (The Verge). The autonomy levels reflect INEMA's interpretation. AL6 is a hypothesis. The demo compares rules chosen by a person.
 
+## How much it costs
+
+The guide, the lab, the reading materials, and the playbook are free, and the kit doesn't charge for use. You only need an AI subscription, for Claude or Codex, if you want to paste the ready-made prompt. Check the price on the official site.
+
+- **🧠 AI:** Reads the kit, explains the rules, runs the test with your go-ahead, suggests a fifth case, and writes a new test. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The lab runs in your browser, and the test of the three rules runs in Python 3 on your computer. Neither one uses AI.
+
 ## What’s in the kit
 
 This kit helps you learn to check an alert rule before handing the work over to AI, using a small test to see what each choice gets right and what it misses. Here’s what you get:

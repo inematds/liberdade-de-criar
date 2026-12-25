@@ -30,6 +30,13 @@ Os prazos citados são estimativas de Bill Gates na entrevista a Nilay Patel no 
 
 Baixe o ZIP em **Code → Download ZIP**, extraia o conteúdo e abra [laboratorio/index.html](laboratorio/index.html) no navegador. Funciona sem conta e sem internet. Para repetir o teste em Python 3, use a biblioteca padrão.
 
+## Quanto custa
+
+O guia, o laboratório, as leituras e o playbook são gratuitos, e o kit não cobra por uso. Você só precisa de uma assinatura de IA, do Claude ou do Codex, se quiser colar o pedido pronto. Confira o preço no site oficial.
+
+- **🧠 IA:** Lê o kit, explica as regras, roda o teste com o seu sim, propõe um quinto caso e escreve um teste novo. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O laboratório roda no navegador, e o teste das três regras roda em Python 3 no seu computador. Nenhum dos dois gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você aprender a conferir uma regra de alerta antes de entregar o trabalho à IA, vendo num teste pequeno o que cada escolha acerta e o que deixa passar. Para isso, você recebe:

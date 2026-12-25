@@ -30,6 +30,13 @@ Los plazos citados son estimaciones de Bill Gates en la entrevista con Nilay Pat
 
 Descarga el ZIP en **Code → Download ZIP**, extrae el contenido y abre [laboratorio/index.html](laboratorio/index.html) en el navegador. Funciona sin cuenta y sin conexión a internet. Para repetir la prueba en Python 3, usa la biblioteca estándar.
 
+## Cuánto cuesta
+
+La guía, el laboratorio, las lecturas y el playbook son gratuitos, y el kit no cobra por uso. Solo necesitas una suscripción de IA, de Claude o de Codex, si quieres pegar la instrucción lista. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Lee el kit, explica las reglas, ejecuta la prueba con tu aprobación, propone un quinto caso y escribe una prueba nueva. Esto consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El laboratorio funciona en el navegador, y la prueba de las tres reglas se ejecuta en Python 3 en tu computadora. Ninguno de los dos consume IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a aprender a revisar una regla de alerta antes de delegar el trabajo a la IA, viendo en una prueba pequeña qué acierta cada decisión y qué pasa por alto. Para eso, recibes lo siguiente:
